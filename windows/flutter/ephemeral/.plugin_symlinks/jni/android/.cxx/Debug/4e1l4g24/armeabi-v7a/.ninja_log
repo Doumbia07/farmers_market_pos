@@ -1,0 +1,7 @@
+# ninja log v5
+25	672	7992050616254393	CMakeFiles/jni.dir/include/dart_api_dl.c.o	e3d2ae05a75d271e
+11	920	7992050618704431	CMakeFiles/jni.dir/dartjni.c.o	efc352ff68ac1470
+1	1079	7992050620354341	CMakeFiles/jni.dir/third_party/global_jni_env.c.o	91372e0adc8e4beb
+1080	1591	7992050625449391	C:/Users/LEIDAS/Desktop/XpertBot/farmers_market_pos/build/jni/intermediates/cxx/Debug/4e1l4g24/obj/armeabi-v7a/libdartjni.so	363f85548e7b16f0
+19	524	7992106307165152	C:/Users/LEIDAS/Desktop/XpertBot/farmers_market_pos/build/jni/intermediates/cxx/Debug/4e1l4g24/obj/armeabi-v7a/libdartjni.so	363f85548e7b16f0
+7	1286	7992138451847312	C:/Users/LEIDAS/Desktop/XpertBot/farmers_market_pos/build/jni/intermediates/cxx/Debug/4e1l4g24/obj/armeabi-v7a/libdartjni.so	363f85548e7b16f0

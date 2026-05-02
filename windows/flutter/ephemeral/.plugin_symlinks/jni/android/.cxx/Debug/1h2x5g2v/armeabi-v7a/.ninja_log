@@ -1,0 +1,5 @@
+# ninja log v5
+23	485	7990287667974300	CMakeFiles/jni.dir/include/dart_api_dl.c.o	e3d2ae05a75d271e
+11	670	7990287669864319	CMakeFiles/jni.dir/dartjni.c.o	efc352ff68ac1470
+2	998	7990287673094244	CMakeFiles/jni.dir/third_party/global_jni_env.c.o	91372e0adc8e4beb
+999	1416	7990287677170002	C:/Users/LEIDAS/Desktop/Flutter/todo_list_sql/build/jni/intermediates/cxx/Debug/1h2x5g2v/obj/armeabi-v7a/libdartjni.so	9a6ba2e2abac69e2
